@@ -1,0 +1,15 @@
+{
+  "ontology": "reading_room_ontology",
+  "mappings": [
+    {
+      "concept": "ReadingPass",
+      "id": "reading-pass",
+      "aliases": ["Reading Pass", "Circulation Pass"]
+    },
+    {
+      "concept": "ArchiveCard",
+      "id": "archive-card",
+      "aliases": ["Archive Card"]
+    }
+  ]
+}

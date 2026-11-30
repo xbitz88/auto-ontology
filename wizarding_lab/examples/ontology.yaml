@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: Apache-2.0
+
+# Synthetic example in the standalone Ossie ontology export dialect.
+version: 0.2.0.dev0
+name: reading_room_ontology
+description: Synthetic only; never copied to the candidate.
+ontology:
+- concept: ReadingPass
+  type: EntityType
+  description: Synthetic internal description
+  relationships:
+  - name: archive_card
+    roles:
+    - concept: ArchiveCard
+    multiplicity: ManyToOne
+    verbalizes:
+    - '{ReadingPass} has {ArchiveCard}'
+- concept: ArchiveCard
+  type: EntityType
+- concept: UnreviewedConcept
+  type: EntityType
